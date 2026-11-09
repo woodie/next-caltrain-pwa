@@ -33,11 +33,11 @@ Firefox 84, the Mac keys for the phone's keys, and taking screenshots.
 
 On KaiOS 2.5 phones it's in the KaiStore: search for Next Caltrain.
 
-![Phones running Next Caltrain](https://raw.githubusercontent.com/woodie/next-caltrain-pwa/master/docs/phones.jpg)
+![Phones running Next Caltrain](docs/phones.jpg)
 
-![Screenshot](https://raw.githubusercontent.com/woodie/next-caltrain-pwa/master/docs/0.1.png) &nbsp;
-![Screenshot](https://raw.githubusercontent.com/woodie/next-caltrain-pwa/master/docs/0.2.png) &nbsp;
-![Screenshot](https://raw.githubusercontent.com/woodie/next-caltrain-pwa/master/docs/0.3.png)
+![Screenshot](docs/0.1.png) &nbsp;
+![Screenshot](docs/0.2.png) &nbsp;
+![Screenshot](docs/0.3.png)
 
 ## Schedule feed
 
