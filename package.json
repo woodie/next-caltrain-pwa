@@ -36,5 +36,8 @@
     "neostandard": "^0.14.1",
     "penultimate": "^0.1.1",
     "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "glob": "^14.0.9"
   }
 }
